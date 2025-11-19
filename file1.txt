@@ -1,4 +1,4 @@
 You are setting up Git on anew system.
 Create a file. Add changes and commit.
 Create a branch.
-Changed line.
+Changed line in file.
