@@ -1,0 +1,5 @@
+You are installing Git.
+Create a repo.
+Create a file.
+Add and commit changes.
+Create anew branch and merge.
