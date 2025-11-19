@@ -1,5 +1,4 @@
-You are installing Git.
-Create a repo.
-Create a file.
-Add and commit changes.
+You are setting up Git on anew system.
+Create a file. Add changes and commit.
+Create a branch.
 Changed line.
